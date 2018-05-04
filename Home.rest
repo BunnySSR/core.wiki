@@ -1,0 +1,3 @@
+Simple API SSR
+==============
+A simple api-based server-side-rendering framework written in PHP.

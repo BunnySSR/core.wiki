@@ -1,0 +1,4 @@
+Installation
+============
+::
+    composer create-project boxsnake/simple-api-ssr <project_path> # via Composer

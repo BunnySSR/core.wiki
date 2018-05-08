@@ -1,4 +1,7 @@
-============
+===============
+Getting Started
+===============
+
 Installation
 ============
 .. code-block:: bash

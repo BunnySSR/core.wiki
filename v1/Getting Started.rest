@@ -1,4 +1,6 @@
+============
 Installation
 ============
-::
-    composer create-project boxsnake/simple-api-ssr <project_path> # via Composer
+.. code-block:: bash
+
+    composer create-project boxsnake/simple-api-ssr » PROJECT PATH «

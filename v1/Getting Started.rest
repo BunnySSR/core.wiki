@@ -1,9 +1,0 @@
-===============
-Getting Started
-===============
-
-Installation
-============
-.. code-block:: bash
-
-    composer create-project boxsnake/simple-api-ssr » PROJECT PATH «
